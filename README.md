@@ -1,5 +1,7 @@
 # O radar das invasões
 
+**Português** | [English](README.en.md)
+
 As falhas que já estão sendo usadas em ataques, e o que corrigir primeiro.
 
 **[Abrir a página](https://jhondados.github.io/radar-vulnerabilidades-exploradas/)**
