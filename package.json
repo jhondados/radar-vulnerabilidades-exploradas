@@ -1,0 +1,1 @@
+{"name":"radar-vulnerabilidades-exploradas","private":true,"type":"module","scripts":{"test":"node --test testes/ comum/testes/"}}
